@@ -31,7 +31,13 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.local
 .env*.local
+
+# Firebase / Google native config (download from Firebase Console; never commit)
+google-services.json
+GoogleService-Info.plist
 
 # typescript
 *.tsbuildinfo
